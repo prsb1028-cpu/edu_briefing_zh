@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>韩国教育新闻每日简报 (2026年12月26日)</title>
+<style>
+  :root { --navy: #123456; --border: #d8e1e8; --text: #1f2937; --muted: #64748b; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif;
+    background: #eef2f6; color: var(--text); line-height: 1.55; padding: 20px 12px 48px;
+  }
+  a { color: #111827; text-decoration: none; }
+  a:hover { color: #0b57d0; text-decoration: underline; }
+
+  .container {
+    max-width: 1120px; margin: 0 auto; background: #fff;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.08); border-radius: 10px; overflow: hidden;
+  }
+  .masthead {
+    background: linear-gradient(120deg, #dff0fb 0%, #f4f9fd 55%, #ffffff 100%);
+    border-bottom: 3px solid var(--navy); padding: 26px 34px 20px;
+    display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px;
+  }
+  .masthead h1 { font-size: 28px; color: var(--navy); letter-spacing: -0.3px; }
+  .masthead .sub { font-size: 14px; color: #334155; margin-top: 4px; font-weight: 700; }
+
+  .nav-pills {
+    display: flex; flex-wrap: wrap; gap: 7px; padding: 11px 34px;
+    background: #f8fafc; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10;
+  }
+  .nav-pills a {
+    font-size: 12.5px; font-weight: 700; color: var(--navy); background: #fff;
+    border: 1px solid #cbd5e1; border-radius: 999px; padding: 5px 12px;
+  }
+  .nav-pills a:hover { background: var(--navy); color: #fff; text-decoration: none; }
+
+  .content { padding: 24px 34px 36px; }
+  .clip-section { margin-bottom: 34px; }
+  .sec-head {
+    border-bottom: 2px solid var(--navy); padding-bottom: 6px; margin-bottom: 12px;
+    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
+  }
+  .sec-head h2 { font-size: 18px; color: var(--navy); }
+  .sec-note { font-size: 12px; color: var(--muted); }
+  .badge {
+    display: inline-block; font-size: 11px; background: var(--navy); color: #fff;
+    padding: 2px 8px; border-radius: 999px; vertical-align: middle; margin-left: 6px;
+  }
+
+  .top5-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .top5-card { border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 14px 16px; background: #fbfdff; }
+  .top5-head {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1.5px solid #dbeafe; padding-bottom: 7px; margin-bottom: 9px;
+  }
+  .top5-head h3 { font-size: 15.5px; color: var(--navy); }
+  .more-link { font-size: 11.5px; font-weight: 700; color: #2563eb; }
+  .top5-card ol { list-style: none; }
+  .top5-card li {
+    font-size: 13.5px; padding: 5px 0; border-bottom: 1px dotted #e2e8f0;
+    display: flex; align-items: flex-start; gap: 7px;
+  }
+  .top5-card li:last-child { border-bottom: none; }
+  .rank-badge {
+    display: inline-flex; align-items: center; justify-content: center; width: 19px; height: 19px;
+    border-radius: 4px; background: var(--navy); color: #fff; font-size: 11px; font-weight: 800;
+    flex-shrink: 0; margin-top: 2px;
+  }
+
+  .wc-main-box, .net-box {
+    border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 14px 16px; background: #fff; margin-bottom: 16px;
+  }
+  .wc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .wc-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; background: #fcfdff; }
+  .wc-card-head { border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; margin-bottom: 6px; }
+  .wc-card-head h3 { font-size: 14.5px; color: var(--navy); }
+  .wc-svg { width: 100%; height: auto; display: block; background: #fff; border-radius: 6px; }
+  .kw-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed #e2e8f0; }
+  .kw-pill { font-size: 11.5px; background: #eff6ff; color: #1e3a8a; border: 1px solid #bfdbfe; border-radius: 999px; padding: 2px 9px; }
+  .kw-pill b { margin-left: 2px; color: #0f766e; }
+
+  .net-svg { width: 100%; height: auto; display: block; background: #fafcff; border: 1px solid #e2e8f0; border-radius: 8px; }
+  .net-meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: #475569; margin-bottom: 10px; }
+  .cl-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .cl-card { border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; background: #fcfdff; }
+  .cl-title { font-size: 14px; font-weight: 800; margin-bottom: 8px; }
+  .cl-kws { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .cl-kw { font-size: 11.5px; font-weight: 700; border: 1px solid; border-radius: 999px; padding: 2px 9px; }
+  .cl-kw small { font-weight: 500; opacity: 0.85; }
+  .cl-pairs { font-size: 12px; color: #475569; }
+
+  .clip-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .clip-table tr { border-bottom: 1px solid #edf2f7; }
+  .clip-table tr:hover { background: #f8fafc; }
+  .clip-table td { padding: 8px 6px; vertical-align: top; }
+  .col-num { width: 34px; color: #94a3b8; font-weight: 700; font-size: 12px; }
+  .col-src { width: 115px; font-weight: 700; color: #1e3a5f; white-space: nowrap; }
+  .col-title { font-weight: 600; }
+  .col-date { margin-left: 8px; font-size: 11.5px; color: var(--muted); white-space: nowrap; font-weight: 400; }
+  .orig-ko { font-size: 11.5px; color: #64748b; font-weight: 400; margin-top: 2px; }
+  .empty { color: #94a3b8; font-size: 13px; padding: 10px 4px; }
+
+  .sido-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 12px; }
+  .sido-card { border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; background: #fcfdff; }
+  .sido-card h3 { font-size: 15px; color: var(--navy); border-bottom: 1.5px solid #dbeafe; padding-bottom: 6px; margin-bottom: 8px; }
+  .sido-card ul { list-style: none; }
+  .sido-card li { font-size: 13px; padding: 4px 0; border-bottom: 1px dotted #e2e8f0; }
+  .sido-card li:last-child { border-bottom: none; }
+  .mini-src { font-size: 11.5px; color: var(--muted); }
+
+  .footer { text-align: center; font-size: 12px; color: var(--muted); padding: 18px; border-top: 1px solid var(--border); background: #f8fafc; }
+
+  @media (max-width: 760px) {
+    .top5-grid, .wc-grid, .cl-grid, .sido-grid { grid-template-columns: 1fr; }
+    .nav-pills { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; white-space: nowrap; padding: 10px 14px; }
+    body { padding: 0 0 36px; }
+    .container { border-radius: 0; box-shadow: none; }
+    .masthead, .content { padding-left: 16px; padding-right: 16px; }
+    .col-src { width: 80px; font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="masthead">
+    <div>
+      <h1>韩国教育新闻每日简报</h1>
+      <div class="sub">2026年12月26日 (星期六) · 教育行政 · 高等教育 · 17个市·道教育厅动态</div>
+    </div>
+    <div style="font-size:12px; color:#475569;">共分析 5 篇新闻 · 点击标题直达韩语原文</div>
+  </header>
+
+  <nav class="nav-pills">
+    <a href="#top5-summary">领域热点 TOP 5</a>
+    <a href="#wordclouds">核心词云</a>
+    <a href="#network-cluster">网络聚类分析</a>
+    <a href="#moe">韩国教育部动态</a>
+    <a href="#cat-교육재정">教育财政</a>
+    <a href="#cat-교육법">教育法规</a>
+    <a href="#cat-교육행정일반">教育行政综合</a>
+    <a href="#cat-고등교육">高等教育</a>
+    <a href="#sido">17个市·道教育厅</a>
+  </nav>
+
+  <main class="content">
+    <section class="clip-section" id="top5-summary">
+      <div class="sec-head">
+        <h2>各领域热点新闻 TOP 5 <span class="badge">速览</span></h2>
+        <span class="sec-note">按热度排名与主流媒体权重精选前5篇</span>
+      </div>
+      <div class="top5-grid"><div class="top5-card">
+  <div class="top5-head"><h3>教育财政</h3><a class="more-link" href="#cat-교육재정">查看全部 TOP 10 →</a></div>
+  <ol><li class="empty">暂无采集新闻</li></ol>
+</div><div class="top5-card">
+  <div class="top5-head"><h3>教育法规</h3><a class="more-link" href="#cat-교육법">查看全部 TOP 10 →</a></div>
+  <ol><li class="empty">暂无采集新闻</li></ol>
+</div><div class="top5-card">
+  <div class="top5-head"><h3>教育行政综合</h3><a class="more-link" href="#cat-교육행정일반">查看全部 TOP 10 →</a></div>
+  <ol><li class="empty">暂无采集新闻</li></ol>
+</div><div class="top5-card">
+  <div class="top5-head"><h3>高等教育</h3><a class="more-link" href="#cat-고등교육">查看全部 TOP 10 →</a></div>
+  <ol><li class="empty">暂无采集新闻</li></ol>
+</div></div>
+    </section>
+
+    <section class="clip-section" id="wordclouds">
+      <div class="sec-head">
+        <h2>今日韩国教育核心关键词词云 <span class="badge">停用词过滤·同义词归并</span></h2>
+        <span class="sec-note">悬停词语可查看出现篇数</span>
+      </div>
+      <div class="wc-main-box">
+        <div class="wc-card-head"><h3>今日韩国教育新闻综合关键词 (5篇)</h3></div>
+        <svg viewBox="0 0 960 220" class="wc-svg" xmlns="http://www.w3.org/2000/svg"><text x="480.0" y="120.3" text-anchor="middle" font-size="33.0" font-weight="900" fill="#0f2942">学习<title>学习: 2篇</title></text><text x="454.2" y="82.7" text-anchor="middle" font-size="12.5" font-weight="900" fill="#1d4ed8">快乐地<title>快乐地: 1篇</title></text><text x="512.1" y="82.5" text-anchor="middle" font-size="12.5" font-weight="900" fill="#0f766e">满的<title>满的: 1篇</title></text><text x="539.0" y="102.8" text-anchor="middle" font-size="12.5" font-weight="900" fill="#b45309">学术的<title>学术的: 1篇</title></text><text x="539.0" y="130.5" text-anchor="middle" font-size="12.5" font-weight="900" fill="#9f1239">寒假<title>寒假: 1篇</title></text><text x="510.1" y="152.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">随心所欲<title>随心所欲: 1篇</title></text><text x="464.4" y="157.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f2942">平台<title>平台: 1篇</title></text><text x="423.1" y="141.7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">法规<title>法规: 1篇</title></text><text x="406.7" y="111.7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f766e">管辖权<title>管辖权: 1篇</title></text><text x="437.9" y="57.9" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b45309">部分修订条例<title>部分修订条例: 1篇</title></text><text x="545.8" y="83.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9f1239">决定<title>决定: 1篇</title></text><text x="429.0" y="162.7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">通过<title>通过: 1篇</title></text><text x="390.3" y="130.7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f2942">内阁<title>内阁: 1篇</title></text><text x="393.0" y="89.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">审议<title>审议: 1篇</title></text><text x="537.6" y="61.1" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f766e">高等教育法<title>高等教育法: 1篇</title></text><text x="580.0" y="97.0" text-anchor="middle" font-size="12.5" font-weight="500" fill="#b45309">未来<title>未来: 1篇</title></text><text x="525.8" y="177.4" text-anchor="middle" font-size="12.5" font-weight="500" fill="#9f1239">基本计划<title>基本计划: 1篇</title></text><text x="584.5" y="120.1" text-anchor="middle" font-size="12.5" font-weight="500" fill="#334155">片<title>片: 1篇</title></text><text x="576.2" y="143.1" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f2942">障碍<title>障碍: 1篇</title></text><text x="451.2" y="182.9" text-anchor="middle" font-size="12.5" font-weight="500" fill="#1d4ed8">全球的<title>全球的: 1篇</title></text><text x="387.2" y="155.8" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f766e">语言<title>语言: 1篇</title></text><text x="470.6" y="37.9" text-anchor="middle" font-size="12.5" font-weight="500" fill="#b45309">晋升<title>晋升: 1篇</title></text><text x="344.5" y="105.0" text-anchor="middle" font-size="12.5" font-weight="500" fill="#9f1239">特殊外语<title>特殊外语: 1篇</title></text><text x="512.5" y="39.7" text-anchor="middle" font-size="12.5" font-weight="500" fill="#334155">超过<title>超过: 1篇</title></text><text x="401.8" y="183.2" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f2942">班级<title>班级: 1篇</title></text><text x="348.8" y="135.1" text-anchor="middle" font-size="12.5" font-weight="500" fill="#1d4ed8">问题<title>问题: 1篇</title></text><text x="356.8" y="75.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f766e">醒来<title>醒来: 1篇</title></text><text x="424.1" y="32.4" text-anchor="middle" font-size="12.5" font-weight="500" fill="#b45309">扩大<title>扩大: 1篇</title></text><text x="569.2" y="173.4" text-anchor="middle" font-size="12.5" font-weight="500" fill="#9f1239">UP<title>UP: 1篇</title></text><text x="565.4" y="40.8" text-anchor="middle" font-size="12.5" font-weight="500" fill="#334155">做到这一点<title>做到这一点: 1篇</title></text><text x="600.6" y="63.6" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f2942">课堂<title>课堂: 1篇</title></text><text x="625.7" y="125.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#1d4ed8">个人历史<title>个人历史: 1篇</title></text><text x="621.7" y="93.0" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f766e">高校<title>高校: 1篇</title></text><text x="538.9" y="203.0" text-anchor="middle" font-size="12.5" font-weight="500" fill="#b45309">我支持你<title>我支持你: 1篇</title></text></svg>
+        <div class="kw-bar"><span class="kw-pill">#学习 <b>2</b></span><span class="kw-pill">#快乐地 <b>1</b></span><span class="kw-pill">#满的 <b>1</b></span><span class="kw-pill">#学术的 <b>1</b></span><span class="kw-pill">#寒假 <b>1</b></span><span class="kw-pill">#随心所欲 <b>1</b></span><span class="kw-pill">#平台 <b>1</b></span><span class="kw-pill">#法规 <b>1</b></span></div>
+      </div>
+      <div class="wc-grid"><div class="wc-card">
+  <div class="wc-card-head"><h3>教育法规 核心关键词</h3></div>
+  <svg viewBox="0 0 460 210" class="wc-svg" xmlns="http://www.w3.org/2000/svg"><text x="230.0" y="105.0" text-anchor="middle" fill="#94a3b8" font-size="14">暂无足够关键词数据</text></svg>
+  
+</div><div class="wc-card">
+  <div class="wc-card-head"><h3>教育财政 核心关键词</h3></div>
+  <svg viewBox="0 0 460 210" class="wc-svg" xmlns="http://www.w3.org/2000/svg"><text x="230.0" y="105.0" text-anchor="middle" fill="#94a3b8" font-size="14">暂无足够关键词数据</text></svg>
+  
+</div><div class="wc-card">
+  <div class="wc-card-head"><h3>地方教育 核心关键词</h3></div>
+  <svg viewBox="0 0 460 210" class="wc-svg" xmlns="http://www.w3.org/2000/svg"><text x="230.0" y="105.0" text-anchor="middle" fill="#94a3b8" font-size="14">暂无足够关键词数据</text></svg>
+  
+</div><div class="wc-card">
+  <div class="wc-card-head"><h3>各地教育厅 核心关键词</h3></div>
+  <svg viewBox="0 0 460 210" class="wc-svg" xmlns="http://www.w3.org/2000/svg"><text x="230.0" y="105.0" text-anchor="middle" fill="#94a3b8" font-size="14">暂无足够关键词数据</text></svg>
+  
+</div></div>
+    </section>
+
+    <section class="clip-section" id="network-cluster">
+      <div class="sec-head">
+        <h2>关键词共现网络聚类分析 <span class="badge">3个主题聚类 · 模块度 Q=0.66</span></h2>
+        <span class="sec-note">节点大小=连接中心度 · 实线=聚类内共现 · 虚线=跨聚类共现</span>
+      </div>
+      <div class="net-box">
+        <div class="net-meta">
+          <span><b>分析文档数:</b> 5篇（去重）</span>
+          <span><b>核心节点:</b> 24个</span>
+          <span><b>共现连线:</b> 70条</span>
+          <span><b>模块度 (Q):</b> 0.66</span>
+        </div>
+        <svg viewBox="0 0 980 440" class="net-svg" xmlns="http://www.w3.org/2000/svg"><line x1="108.4" y1="44.9" x2="75.0" y2="83.4" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>寒假 — 随心所欲 (共现 1次)</title></line><line x1="108.4" y1="44.9" x2="75.0" y2="128.0" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>寒假 — 满的 (共现 1次)</title></line><line x1="108.4" y1="44.9" x2="118.3" y2="89.7" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>寒假 — 快乐地 (共现 1次)</title></line><line x1="108.4" y1="44.9" x2="75.0" y2="42.0" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>寒假 — 平台 (共现 1次)</title></line><line x1="108.4" y1="44.9" x2="75.0" y2="105.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>寒假 — 学习 (共现 1次)</title></line><line x1="108.4" y1="44.9" x2="75.0" y2="60.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>寒假 — 学术的 (共现 1次)</title></line><line x1="75.0" y1="83.4" x2="75.0" y2="128.0" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>随心所欲 — 满的 (共现 1次)</title></line><line x1="75.0" y1="83.4" x2="118.3" y2="89.7" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>随心所欲 — 快乐地 (共现 1次)</title></line><line x1="75.0" y1="83.4" x2="75.0" y2="42.0" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>随心所欲 — 平台 (共现 1次)</title></line><line x1="75.0" y1="83.4" x2="75.0" y2="105.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>随心所欲 — 学习 (共现 1次)</title></line><line x1="75.0" y1="83.4" x2="75.0" y2="60.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>随心所欲 — 学术的 (共现 1次)</title></line><line x1="75.0" y1="128.0" x2="118.3" y2="89.7" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>满的 — 快乐地 (共现 1次)</title></line><line x1="75.0" y1="128.0" x2="75.0" y2="42.0" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>满的 — 平台 (共现 1次)</title></line><line x1="75.0" y1="128.0" x2="75.0" y2="105.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>满的 — 学习 (共现 1次)</title></line><line x1="75.0" y1="128.0" x2="75.0" y2="60.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>满的 — 学术的 (共现 1次)</title></line><line x1="118.3" y1="89.7" x2="75.0" y2="42.0" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>快乐地 — 平台 (共现 1次)</title></line><line x1="118.3" y1="89.7" x2="75.0" y2="105.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>快乐地 — 学习 (共现 1次)</title></line><line x1="118.3" y1="89.7" x2="75.0" y2="60.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>快乐地 — 学术的 (共现 1次)</title></line><line x1="75.0" y1="42.0" x2="75.0" y2="105.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>平台 — 学习 (共现 1次)</title></line><line x1="75.0" y1="42.0" x2="75.0" y2="60.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>平台 — 学术的 (共现 1次)</title></line><line x1="75.0" y1="105.9" x2="75.0" y2="60.9" stroke="#b45309" stroke-opacity="0.73" stroke-width="4.2"><title>学习 — 学术的 (共现 1次)</title></line><line x1="514.8" y1="398.0" x2="490.0" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>高等教育法 — 内阁 (共现 1次)</title></line><line x1="514.8" y1="398.0" x2="563.3" y2="359.4" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>高等教育法 — 法规 (共现 1次)</title></line><line x1="514.8" y1="398.0" x2="537.5" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>高等教育法 — 管辖权 (共现 1次)</title></line><line x1="514.8" y1="398.0" x2="529.3" y2="347.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>高等教育法 — 审议 (共现 1次)</title></line><line x1="514.8" y1="398.0" x2="581.6" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>高等教育法 — 决定 (共现 1次)</title></line><line x1="514.8" y1="398.0" x2="498.9" y2="365.7" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>高等教育法 — 部分修订条例 (共现 1次)</title></line><line x1="514.8" y1="398.0" x2="559.7" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>高等教育法 — 通过 (共现 1次)</title></line><line x1="490.0" y1="398.0" x2="563.3" y2="359.4" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>内阁 — 法规 (共现 1次)</title></line><line x1="490.0" y1="398.0" x2="537.5" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>内阁 — 管辖权 (共现 1次)</title></line><line x1="490.0" y1="398.0" x2="529.3" y2="347.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>内阁 — 审议 (共现 1次)</title></line><line x1="490.0" y1="398.0" x2="581.6" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>内阁 — 决定 (共现 1次)</title></line><line x1="490.0" y1="398.0" x2="498.9" y2="365.7" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>内阁 — 部分修订条例 (共现 1次)</title></line><line x1="490.0" y1="398.0" x2="559.7" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>内阁 — 通过 (共现 1次)</title></line><line x1="563.3" y1="359.4" x2="537.5" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>法规 — 管辖权 (共现 1次)</title></line><line x1="563.3" y1="359.4" x2="529.3" y2="347.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>法规 — 审议 (共现 1次)</title></line><line x1="563.3" y1="359.4" x2="581.6" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>法规 — 决定 (共现 1次)</title></line><line x1="563.3" y1="359.4" x2="498.9" y2="365.7" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>法规 — 部分修订条例 (共现 1次)</title></line><line x1="563.3" y1="359.4" x2="559.7" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>法规 — 通过 (共现 1次)</title></line><line x1="537.5" y1="398.0" x2="529.3" y2="347.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>管辖权 — 审议 (共现 1次)</title></line><line x1="537.5" y1="398.0" x2="581.6" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>管辖权 — 决定 (共现 1次)</title></line><line x1="537.5" y1="398.0" x2="498.9" y2="365.7" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>管辖权 — 部分修订条例 (共现 1次)</title></line><line x1="537.5" y1="398.0" x2="559.7" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>管辖权 — 通过 (共现 1次)</title></line><line x1="529.3" y1="347.0" x2="581.6" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>审议 — 决定 (共现 1次)</title></line><line x1="529.3" y1="347.0" x2="498.9" y2="365.7" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>审议 — 部分修订条例 (共现 1次)</title></line><line x1="529.3" y1="347.0" x2="559.7" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>审议 — 通过 (共现 1次)</title></line><line x1="581.6" y1="398.0" x2="498.9" y2="365.7" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>决定 — 部分修订条例 (共现 1次)</title></line><line x1="581.6" y1="398.0" x2="559.7" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>决定 — 通过 (共现 1次)</title></line><line x1="498.9" y1="365.7" x2="559.7" y2="398.0" stroke="#0f766e" stroke-opacity="0.73" stroke-width="4.2"><title>部分修订条例 — 通过 (共现 1次)</title></line><line x1="853.9" y1="95.2" x2="866.7" y2="71.4" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>全球的 — 基本计划 (共现 1次)</title></line><line x1="853.9" y1="95.2" x2="863.3" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>全球的 — 超过 (共现 1次)</title></line><line x1="853.9" y1="95.2" x2="905.0" y2="95.2" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>全球的 — 未来 (共现 1次)</title></line><line x1="853.9" y1="95.2" x2="905.0" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>全球的 — 语言 (共现 1次)</title></line><line x1="853.9" y1="95.2" x2="892.7" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>全球的 — 片 (共现 1次)</title></line><line x1="853.9" y1="95.2" x2="820.0" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>全球的 — 障碍 (共现 1次)</title></line><line x1="853.9" y1="95.2" x2="791.0" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>全球的 — 晋升 (共现 1次)</title></line><line x1="853.9" y1="95.2" x2="905.0" y2="133.8" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>全球的 — 特殊外语 (共现 1次)</title></line><line x1="866.7" y1="71.4" x2="863.3" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>基本计划 — 超过 (共现 1次)</title></line><line x1="866.7" y1="71.4" x2="905.0" y2="95.2" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>基本计划 — 未来 (共现 1次)</title></line><line x1="866.7" y1="71.4" x2="905.0" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>基本计划 — 语言 (共现 1次)</title></line><line x1="866.7" y1="71.4" x2="892.7" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>基本计划 — 片 (共现 1次)</title></line><line x1="866.7" y1="71.4" x2="820.0" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>基本计划 — 障碍 (共现 1次)</title></line><line x1="866.7" y1="71.4" x2="791.0" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>基本计划 — 晋升 (共现 1次)</title></line><line x1="866.7" y1="71.4" x2="905.0" y2="133.8" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>基本计划 — 特殊外语 (共现 1次)</title></line><line x1="863.3" y1="42.0" x2="905.0" y2="95.2" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>超过 — 未来 (共现 1次)</title></line><line x1="863.3" y1="42.0" x2="905.0" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>超过 — 语言 (共现 1次)</title></line><line x1="863.3" y1="42.0" x2="892.7" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>超过 — 片 (共现 1次)</title></line><line x1="863.3" y1="42.0" x2="820.0" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>超过 — 障碍 (共现 1次)</title></line><line x1="863.3" y1="42.0" x2="791.0" y2="42.0" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>超过 — 晋升 (共现 1次)</title></line><line x1="863.3" y1="42.0" x2="905.0" y2="133.8" stroke="#1d4ed8" stroke-opacity="0.73" stroke-width="4.2"><title>超过 — 特殊外语 (共现 1次)</title></line><g><circle cx="108.4" cy="44.9" r="17.8" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"><title>寒假 (겨울방학) | 聚类 3 | 出现 1篇 | 中心度 6</title></circle><text x="108.4" y="76.7" text-anchor="middle" font-size="14.9" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">寒假</text></g><g><circle cx="75.0" cy="83.4" r="17.8" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"><title>随心所欲 (알차게) | 聚类 3 | 出现 1篇 | 中心度 6</title></circle><text x="75.0" y="115.2" text-anchor="middle" font-size="14.9" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">随心所欲</text></g><g><circle cx="75.0" cy="128.0" r="17.8" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"><title>满的 (알찬) | 聚类 3 | 出现 1篇 | 中心度 6</title></circle><text x="75.0" y="159.8" text-anchor="middle" font-size="14.9" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">满的</text></g><g><circle cx="118.3" cy="89.7" r="17.8" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"><title>快乐地 (즐겁게) | 聚类 3 | 出现 1篇 | 中心度 6</title></circle><text x="118.3" y="121.5" text-anchor="middle" font-size="14.9" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">快乐地</text></g><g><circle cx="75.0" cy="42.0" r="17.8" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"><title>平台 (플랫폼) | 聚类 3 | 出现 1篇 | 中心度 6</title></circle><text x="75.0" y="73.8" text-anchor="middle" font-size="14.9" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">平台</text></g><g><circle cx="75.0" cy="105.9" r="17.8" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"><title>学习 (학습) | 聚类 3 | 出现 1篇 | 中心度 6</title></circle><text x="75.0" y="137.7" text-anchor="middle" font-size="14.9" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">学习</text></g><g><circle cx="75.0" cy="60.9" r="17.8" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"><title>学术的 (학업) | 聚类 3 | 出现 1篇 | 中心度 6</title></circle><text x="75.0" y="92.7" text-anchor="middle" font-size="14.9" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">学术的</text></g><g><circle cx="514.8" cy="398.0" r="19.4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.4"><title>高等教育法 (고등교육법) | 聚类 2 | 出现 1篇 | 中心度 7</title></circle><text x="514.8" y="431.4" text-anchor="middle" font-size="15.4" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">高等教育法</text></g><g><circle cx="490.0" cy="398.0" r="19.4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.4"><title>内阁 (국무회) | 聚类 2 | 出现 1篇 | 中心度 7</title></circle><text x="490.0" y="431.4" text-anchor="middle" font-size="15.4" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">内阁</text></g><g><circle cx="563.3" cy="359.4" r="19.4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.4"><title>法规 (법령) | 聚类 2 | 出现 1篇 | 中心度 7</title></circle><text x="563.3" y="392.8" text-anchor="middle" font-size="15.4" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">法规</text></g><g><circle cx="537.5" cy="398.0" r="19.4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.4"><title>管辖权 (소관) | 聚类 2 | 出现 1篇 | 中心度 7</title></circle><text x="537.5" y="431.4" text-anchor="middle" font-size="15.4" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">管辖权</text></g><g><circle cx="529.3" cy="347.0" r="19.4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.4"><title>审议 (심의) | 聚类 2 | 出现 1篇 | 中心度 7</title></circle><text x="529.3" y="380.4" text-anchor="middle" font-size="15.4" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">审议</text></g><g><circle cx="581.6" cy="398.0" r="19.4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.4"><title>决定 (의결) | 聚类 2 | 出现 1篇 | 中心度 7</title></circle><text x="581.6" y="431.4" text-anchor="middle" font-size="15.4" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">决定</text></g><g><circle cx="498.9" cy="365.7" r="19.4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.4"><title>部分修订条例 (일부개정령안) | 聚类 2 | 出现 1篇 | 中心度 7</title></circle><text x="498.9" y="399.1" text-anchor="middle" font-size="15.4" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">部分修订条例</text></g><g><circle cx="559.7" cy="398.0" r="19.4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.4"><title>通过 (통과) | 聚类 2 | 出现 1篇 | 中心度 7</title></circle><text x="559.7" y="431.4" text-anchor="middle" font-size="15.4" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">通过</text></g><g><circle cx="853.9" cy="95.2" r="21.0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"><title>全球的 (글로벌) | 聚类 1 | 出现 1篇 | 中心度 8</title></circle><text x="853.9" y="130.2" text-anchor="middle" font-size="16.0" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">全球的</text></g><g><circle cx="866.7" cy="71.4" r="21.0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"><title>基本计划 (기본계획) | 聚类 1 | 出现 1篇 | 中心度 8</title></circle><text x="866.7" y="106.4" text-anchor="middle" font-size="16.0" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">基本计划</text></g><g><circle cx="863.3" cy="42.0" r="21.0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"><title>超过 (넘어) | 聚类 1 | 出现 1篇 | 中心度 8</title></circle><text x="863.3" y="77.0" text-anchor="middle" font-size="16.0" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">超过</text></g><g><circle cx="905.0" cy="95.2" r="12.9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"><title>未来 (미래) | 聚类 1 | 出现 1篇 | 中心度 3</title></circle><text x="905.0" y="122.1" text-anchor="middle" font-size="13.2" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">未来</text></g><g><circle cx="905.0" cy="42.0" r="12.9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"><title>语言 (언어) | 聚类 1 | 出现 1篇 | 中心度 3</title></circle><text x="905.0" y="68.9" text-anchor="middle" font-size="13.2" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">语言</text></g><g><circle cx="892.7" cy="42.0" r="12.9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"><title>片 (잇다) | 聚类 1 | 出现 1篇 | 中心度 3</title></circle><text x="892.7" y="68.9" text-anchor="middle" font-size="13.2" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">片</text></g><g><circle cx="820.0" cy="42.0" r="12.9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"><title>障碍 (장벽) | 聚类 1 | 出现 1篇 | 中心度 3</title></circle><text x="820.0" y="68.9" text-anchor="middle" font-size="13.2" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">障碍</text></g><g><circle cx="791.0" cy="42.0" r="12.9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"><title>晋升 (진흥) | 聚类 1 | 出现 1篇 | 中心度 3</title></circle><text x="791.0" y="68.9" text-anchor="middle" font-size="13.2" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">晋升</text></g><g><circle cx="905.0" cy="133.8" r="12.9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"><title>特殊外语 (특수외국어) | 聚类 1 | 出现 1篇 | 中心度 3</title></circle><text x="905.0" y="160.7" text-anchor="middle" font-size="13.2" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">特殊外语</text></g></svg>
+      </div>
+      <div class="cl-grid"><div class="cl-card" style="border-top: 4px solid #1d4ed8">
+  <div class="cl-title" style="color:#1d4ed8">聚类 1: 全球的 · 基本计划</div>
+  <div class="cl-kws"><span class="cl-kw" style="border-color:#1d4ed8; background:#dbeafe; color:#1d4ed8">全球的 <small>(1篇·中心度8)</small></span><span class="cl-kw" style="border-color:#1d4ed8; background:#dbeafe; color:#1d4ed8">基本计划 <small>(1篇·中心度8)</small></span><span class="cl-kw" style="border-color:#1d4ed8; background:#dbeafe; color:#1d4ed8">超过 <small>(1篇·中心度8)</small></span><span class="cl-kw" style="border-color:#1d4ed8; background:#dbeafe; color:#1d4ed8">未来 <small>(1篇·中心度3)</small></span><span class="cl-kw" style="border-color:#1d4ed8; background:#dbeafe; color:#1d4ed8">语言 <small>(1篇·中心度3)</small></span><span class="cl-kw" style="border-color:#1d4ed8; background:#dbeafe; color:#1d4ed8">片 <small>(1篇·中心度3)</small></span><span class="cl-kw" style="border-color:#1d4ed8; background:#dbeafe; color:#1d4ed8">障碍 <small>(1篇·中心度3)</small></span><span class="cl-kw" style="border-color:#1d4ed8; background:#dbeafe; color:#1d4ed8">晋升 <small>(1篇·中心度3)</small></span></div>
+  <div class="cl-pairs"><b>主要共现词对:</b> 全球的↔基本计划(1) / 全球的↔超过(1) / 全球的↔未来(1)</div>
+</div><div class="cl-card" style="border-top: 4px solid #0f766e">
+  <div class="cl-title" style="color:#0f766e">聚类 2: 高等教育法 · 内阁</div>
+  <div class="cl-kws"><span class="cl-kw" style="border-color:#0f766e; background:#ccfbf1; color:#0f766e">高等教育法 <small>(1篇·中心度7)</small></span><span class="cl-kw" style="border-color:#0f766e; background:#ccfbf1; color:#0f766e">内阁 <small>(1篇·中心度7)</small></span><span class="cl-kw" style="border-color:#0f766e; background:#ccfbf1; color:#0f766e">法规 <small>(1篇·中心度7)</small></span><span class="cl-kw" style="border-color:#0f766e; background:#ccfbf1; color:#0f766e">管辖权 <small>(1篇·中心度7)</small></span><span class="cl-kw" style="border-color:#0f766e; background:#ccfbf1; color:#0f766e">审议 <small>(1篇·中心度7)</small></span><span class="cl-kw" style="border-color:#0f766e; background:#ccfbf1; color:#0f766e">决定 <small>(1篇·中心度7)</small></span><span class="cl-kw" style="border-color:#0f766e; background:#ccfbf1; color:#0f766e">部分修订条例 <small>(1篇·中心度7)</small></span><span class="cl-kw" style="border-color:#0f766e; background:#ccfbf1; color:#0f766e">通过 <small>(1篇·中心度7)</small></span></div>
+  <div class="cl-pairs"><b>主要共现词对:</b> 高等教育法↔内阁(1) / 高等教育法↔法规(1) / 高等教育法↔管辖权(1)</div>
+</div><div class="cl-card" style="border-top: 4px solid #b45309">
+  <div class="cl-title" style="color:#b45309">聚类 3: 寒假 · 随心所欲</div>
+  <div class="cl-kws"><span class="cl-kw" style="border-color:#b45309; background:#fef3c7; color:#b45309">寒假 <small>(1篇·中心度6)</small></span><span class="cl-kw" style="border-color:#b45309; background:#fef3c7; color:#b45309">随心所欲 <small>(1篇·中心度6)</small></span><span class="cl-kw" style="border-color:#b45309; background:#fef3c7; color:#b45309">满的 <small>(1篇·中心度6)</small></span><span class="cl-kw" style="border-color:#b45309; background:#fef3c7; color:#b45309">快乐地 <small>(1篇·中心度6)</small></span><span class="cl-kw" style="border-color:#b45309; background:#fef3c7; color:#b45309">平台 <small>(1篇·中心度6)</small></span><span class="cl-kw" style="border-color:#b45309; background:#fef3c7; color:#b45309">学习 <small>(1篇·中心度6)</small></span><span class="cl-kw" style="border-color:#b45309; background:#fef3c7; color:#b45309">学术的 <small>(1篇·中心度6)</small></span></div>
+  <div class="cl-pairs"><b>主要共现词对:</b> 寒假↔随心所欲(1) / 寒假↔满的(1) / 寒假↔快乐地(1)</div>
+</div></div>
+    </section>
+
+    <section class="clip-section" id="moe">
+      <div class="sec-head">
+        <h2>韩国教育部重要新闻与官方博客 <span class="badge">TOP 5</span></h2>
+      </div>
+      <table class="clip-table"><tbody><tr><td class="col-num">01</td><td class="col-src">韩国教育部博客</td><td class="col-title"><a href="https://blog.naver.com/moeblog/224528911291?fromRss=true&amp;trackingCode=rss" target="_blank" rel="noopener">学习很有趣！充分利用你的寒假！学习平台，收获丰硕的寒假</a><span class="col-date">12.24</span><div class="orig-ko">공부는 즐겁게! 겨울방학은 알차게! 알찬 겨울방학을 위한 학습 플랫폼</div></td></tr>
+<tr><td class="col-num">02</td><td class="col-src">韩国教育部博客</td><td class="col-title"><a href="https://blog.naver.com/moeblog/224527276441?fromRss=true&amp;trackingCode=rss" target="_blank" rel="noopener">审议并决定《高等教育法施行令》部分修正案；教育部管辖的法律；国务院通过！</a><span class="col-date">12.23</span><div class="orig-ko">「고등교육법 시행령」 일부개정령안 심의·의결 교육부 소관 법령, 국무회의 통과!</div></td></tr>
+<tr><td class="col-num">03</td><td class="col-src">韩国教育部博客</td><td class="col-title"><a href="https://blog.naver.com/moeblog/224527771123?fromRss=true&amp;trackingCode=rss" target="_blank" rel="noopener">《第三期特殊外语教育推广基本计划》公布，跨越语言障碍，连接世界与未来</a><span class="col-date">12.23</span><div class="orig-ko">언어의 장벽을 넘어, 세계와 미래를 잇다 ‘제3차 특수외국어 교육 진흥 기본계획’ 발표</div></td></tr>
+<tr><td class="col-num">04</td><td class="col-src">韩国教育部博客</td><td class="col-title"><a href="https://blog.naver.com/moeblog/224527274551?fromRss=true&amp;trackingCode=rss" target="_blank" rel="noopener">[上课！ 【唤醒课堂】以问题拓展学习，共同改变</a><span class="col-date">12.23</span><div class="orig-ko">[클래스UP! 교실을 깨워라] 질문으로 넓히는 배움, 함께 만들어가는 변화</div></td></tr>
+<tr><td class="col-num">05</td><td class="col-src">韩国教育部博客</td><td class="col-title"><a href="https://blog.naver.com/moeblog/224526634163?fromRss=true&amp;trackingCode=rss" target="_blank" rel="noopener">【2027大学生首次创业扶持工程】扶持6万名大学生首次创业！</a><span class="col-date">12.22</span><div class="orig-ko">[2027년 대학생 첫 경력 지원 사업] 대학생 6만 명, 첫 경력을 지원합니다!</div></td></tr></tbody></table>
+    </section>
+
+    <section class="clip-section" id="cat-교육재정">
+  <div class="sec-head"><h2>教育财政 <span class="badge">TOP 0</span></h2></div>
+  <table class="clip-table"><tbody><tr><td colspan="3" class="empty">暂无最新采集新闻</td></tr></tbody></table>
+</section><section class="clip-section" id="cat-교육법">
+  <div class="sec-head"><h2>教育法规 <span class="badge">TOP 0</span></h2></div>
+  <table class="clip-table"><tbody><tr><td colspan="3" class="empty">暂无最新采集新闻</td></tr></tbody></table>
+</section><section class="clip-section" id="cat-교육행정일반">
+  <div class="sec-head"><h2>教育行政综合 <span class="badge">TOP 0</span></h2></div>
+  <table class="clip-table"><tbody><tr><td colspan="3" class="empty">暂无最新采集新闻</td></tr></tbody></table>
+</section><section class="clip-section" id="cat-고등교육">
+  <div class="sec-head"><h2>高等教育 <span class="badge">TOP 0</span></h2></div>
+  <table class="clip-table"><tbody><tr><td colspan="3" class="empty">暂无最新采集新闻</td></tr></tbody></table>
+</section>
+
+    <section class="clip-section" id="sido">
+      <div class="sec-head">
+        <h2>韩国17个市·道教育厅主要新闻 <span class="badge">各厅5篇</span></h2>
+      </div>
+      <div class="sido-grid"><div class="sido-card">
+  <h3>首尔特别市教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>釜山广域市教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>大邱广域市教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>仁川广域市教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>光州广域市教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>大田广域市教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>蔚山广域市教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>世宗特别自治市教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>京畿道教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>江原特别自治道教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>忠清北道教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>忠清南道教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>全北特别自治道教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>全罗南道教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>庆尚北道教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>庆尚南道教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div><div class="sido-card">
+  <h3>济州特别自治道教育厅</h3>
+  <ul><li class="empty">暂无最新新闻</li></ul>
+</div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    每日自动采集并翻译生成的韩国教育政策与行政研究简报（简体中文版）。
+  </footer>
+</div>
+</body>
+</html>
